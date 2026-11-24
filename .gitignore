@@ -1,0 +1,14 @@
+# Capturas crudas de retailers (se regeneran con src/vtex_celema.py)
+data/raw/*
+!data/raw/.gitkeep
+
+# Entorno y credenciales
+.env
+.env.*
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
